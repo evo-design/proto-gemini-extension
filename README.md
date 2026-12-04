@@ -5,13 +5,13 @@
   </picture>
 </p>
 
-# Proto for Gemini CLI
+# Proto for Gemini CLI and Antigravity
 
-A [Gemini CLI](https://github.com/google-gemini/gemini-cli) extension that connects Gemini to
-our hosted MCP server at `https://mcp.evodesign.org/mcp`. It gives Gemini access to Proto's
-catalog of generative-biology tools.
+A [Gemini CLI](https://github.com/google-gemini/gemini-cli) extension and an
+[Antigravity](https://antigravity.google) plugin that connect to our hosted MCP server at
+`https://mcp.evodesign.org/mcp`. They give the agent access to Proto's catalog of generative-biology tools.
 
-## Install
+## Gemini CLI
 
 ```bash
 gemini extensions install https://github.com/evo-design/proto-gemini-extension
@@ -19,6 +19,15 @@ gemini extensions install https://github.com/evo-design/proto-gemini-extension
 
 Start Gemini CLI and run `/mcp auth proto` to sign in to your Proto account. Then run `/mcp` to
 confirm that the server is connected.
+
+## Antigravity
+
+```bash
+git clone https://github.com/evo-design/proto-gemini-extension
+agy plugin install ./proto-gemini-extension
+```
+
+Open `/plugin`, expand **proto** under Installed, and choose **Sign in**.
 
 ## Without the extension
 

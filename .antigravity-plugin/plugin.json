@@ -1,0 +1,28 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "proto",
+  "displayName": "Proto",
+  "description": "Run Proto's generative-biology tools, from protein language models to structure predictors and docking, on your own Modal workspace.",
+  "version": "1.0.0",
+  "logo": "assets/proto-icon.png",
+  "suggestedPrompts": [
+    "Which Proto tools can I run right now?",
+    "Use Proto to fold GFP with ESMFold2, then run DSSP on the returned structure",
+    "On Proto, use Minerva to analyze a TwoAYGGAY locus from Pseudomonas fluorescens SBW25, including some flanking sequence, visualize predicted base-pairing and repeats with base pairing in red and repeats in purple. Compare to the existing Rfam annotation"
+  ],
+  "author": {
+    "name": "Proto Team",
+    "url": "https://proto.evodesign.org"
+  },
+  "homepage": "https://proto.evodesign.org/docs/mcp/installation",
+  "repository": "https://github.com/evo-design/proto-gemini-extension",
+  "license": "MIT",
+  "keywords": [
+    "biology",
+    "protein design",
+    "bioinformatics",
+    "structure prediction",
+    "generative biology",
+    "modal"
+  ]
+}
