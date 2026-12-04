@@ -2,7 +2,7 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "proto",
   "displayName": "Proto",
-  "description": "Run Proto's generative-biology tools, from protein language models to structure predictors and docking, on your own Modal workspace.",
+  "description": "Run Proto's generative-biology tools, from protein language models to structure predictors and docking, on your Modal workspace.",
   "version": "1.0.0",
   "logo": "assets/proto-icon.png",
   "suggestedPrompts": [
