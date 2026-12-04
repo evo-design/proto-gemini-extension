@@ -5,5 +5,5 @@
   "mcpServers": {
     "proto": { "httpUrl": "https://mcp.evodesign.org/mcp", "oauth": { "enabled": true } }
   },
-  "contextFileName": "GEMINI.md"
+  "contextFileName": "rules/AGENTS.md"
 }

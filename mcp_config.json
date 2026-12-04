@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "proto": {
+      "serverUrl": "https://mcp.evodesign.org/mcp",
+      "timeoutSeconds": 600
+    }
+  }
+}
