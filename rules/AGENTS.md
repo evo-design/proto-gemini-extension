@@ -2,7 +2,7 @@
 
 Proto gives you access to a catalog of bioinformatics tools for generative biology. These
 include protein language models, structure predictors, inverse folding, docking, and genomic
-scorers. Tools run through the user's Proto account on their own Modal workspace.
+scorers. Tools run through the user's Proto account on their Modal workspace.
 
 ## Workflow
 
